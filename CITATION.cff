@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+type: dataset
+message: Please cite this dataset if you use the accompanying files. The BibTeX and RIS
+  files cite the accompanying engineering note.
+title: 'Sample offsets across mixed-rate records in EDF and BDF: synthetic files and expected
+  values'
+authors:
+- family-names: Bradshaw-Williams
+  given-names: Kahi
+  affiliation: Phanes Neurotechnology
+date-released: '2026-12-29'
+version: '1.0'
+url: https://phanesneuro.tech/research/edf-bdf-sample-offsets
+abstract: Two synthetic files illustrate how to locate a digital sample when the signals
+  in a record have different sampling rates. Each file contains eight one-second records.
+  Each record stores 256 ramp samples followed by 16 trigger values. The CSV lists the
+  expected byte positions and signed values for 2,048 ramp samples per format. A record-aware
+  calculation matches every expected value. A deliberately incorrect calculation treats
+  the ramp as one continuous block and matches only the first 256 samples in each file.
+  The Python scripts regenerate the files and support independent checks with edfio and
+  pyEDFlib. The examples contain no patient recordings. The checks concern these generated
+  files only and establish neither application performance nor clinical accuracy.
+keywords:
+- electroencephalography
+- European Data Format
+- BioSemi Data Format
+- binary file formats
+- synthetic data
+- reproducible research
+repository-code: https://github.com/DivineCentipede/edf-bdf-sample-offsets
